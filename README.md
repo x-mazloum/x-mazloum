@@ -30,9 +30,10 @@ An interactive keyboard product website featuring 3D product presentation, keyca
 ## Current Focus
 
 * Improving React and Next.js interview readiness
-* Building stronger frontend architecture skills
-* Practicing technical explanations for my projects
+* Strengthening full-stack React / Next.js application architecture
+* Building WorkOrderPro, a field service and maintenance work order management platform
 * Looking for React / Next.js frontend developer opportunities
+* Improving real-world product thinking through business workflows, user roles, and operational use cases
 
 ## Contact
 
