@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi, I'm Mohammad Mazloum
 
-<!--
-**x-mazloum/x-mazloum** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+React Frontend Developer focused on building modern, responsive, and interactive web experiences with React, Next.js, TypeScript, and Three.js.
 
-Here are some ideas to get you started:
+I build frontend projects across different React domains, including full-stack TypeScript applications, CMS-driven websites, interactive product UIs, and 3D web experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I Work With
+
+* React, Next.js, TypeScript, JavaScript
+* Tailwind CSS, responsive UI, component-based architecture
+* Three.js, React Three Fiber, Drei, GSAP
+* Liferay CMS, Prismic, Slice Machine
+* Prisma, tRPC, TanStack Query, Inngest
+* Git, GitHub, Vercel
+
+## Featured Projects
+
+### N8N Clone — Visual Workflow Builder
+
+A full-stack TypeScript workflow builder inspired by n8n, built with Next.js, React, TypeScript, React Flow / XYFlow, Prisma, tRPC, TanStack Query, and Inngest.
+
+### Demo Skateboard — Interactive 3D Product Experience
+
+An interactive 3D skateboard product website built with Next.js, Three.js, React Three Fiber, Drei, GSAP, Matter.js, Tailwind CSS, and Prismic.
+
+### Nimbus Keyboards — Interactive 3D Product Website
+
+An interactive keyboard product website featuring 3D product presentation, keycap customization, switch playground interactions, GSAP animations, Prismic content sections, and e-commerce-style UI.
+
+## Current Focus
+
+* Improving React and Next.js interview readiness
+* Building stronger frontend architecture skills
+* Practicing technical explanations for my projects
+* Looking for React / Next.js frontend developer opportunities
+
+## Contact
+
+* LinkedIn: https://www.linkedin.com/in/mohamad-maz
+* GitHub: https://github.com/x-mazloum
+* Email: [mazmohamad55@gmail.com](mailto:mazmohamad55@gmail.com)
